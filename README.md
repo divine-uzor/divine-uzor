@@ -1,10 +1,6 @@
 # Divine Uzor
 
-**IT Operations & Infrastructure | IT Support | Systems Administration | Azure | Microsoft 365 | Entra ID | Windows Server | Active Directory**
-
-I work across IT operations, infrastructure support, and systems administration, with a focus on building, managing, and documenting reliable technology environments.
-
-My work includes practical Windows Server infrastructure implementation, Active Directory administration, PowerShell automation, networking, and Microsoft Azure cloud infrastructure.
+This profile brings together practical infrastructure projects and technical reference material. The repositories document implementations, configurations, automation, and supporting guides, with the Windows Server infrastructure project serving as a central portfolio piece.
 
 ## Featured Projects
 
