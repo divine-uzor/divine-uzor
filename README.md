@@ -1,6 +1,6 @@
 # Divine Uzor
 
-**IT Operations & Infrastructure | Systems Administration | Microsoft Cloud**
+**IT Operations & Infrastructure | IT Support | Systems Administration | Azure | Microsoft 365 | Entra ID | Windows Server | Active Directory**
 
 I work across IT operations, infrastructure support, and systems administration, with a focus on building, managing, and documenting reliable technology environments.
 
