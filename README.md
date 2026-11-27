@@ -1,41 +1,43 @@
-# Hi, I'm Divine Uzor
+# Divine Uzor
 
-Cloud engineer in training, building in public and documenting everything along the way.
+**IT Operations & Infrastructure | Systems Administration | Microsoft Cloud**
 
-I'm currently focused on Microsoft Azure, working through cloud fundamentals, identity and access management, networking, storage, and security. Every concept I learn gets documented and committed here so others can follow along or use the notes as reference.
+I work across IT operations, infrastructure support, and systems administration, with a focus on building, managing, and documenting reliable technology environments.
 
+My work includes practical Windows Server infrastructure implementation, Active Directory administration, PowerShell automation, networking, and Microsoft Azure cloud infrastructure.
 
+## Featured Projects
 
-## What I'm Working On
+### Windows Server Infrastructure Project
+An end-to-end Windows Server infrastructure project covering virtualization, Active Directory, domain services, access management, Group Policy, storage, network services, PowerShell administration, and employee identity lifecycle automation.
 
-- Preparing for the **AZ-104 Microsoft Azure Administrator** certification
-- Building a structured knowledge base covering core Azure services
-- Deepening my understanding of cloud networking, identity, and security
+[Explore the 18 implementation labs](https://github.com/divine-uzor/Windows-Server)
 
+### Cloud Computing Fundamentals
+A technical reference covering cloud computing concepts and Microsoft Azure services, including compute, networking, storage, identity, access management, and security.
 
+[Explore the repository](https://github.com/divine-uzor/Cloud-Computing-Fundamentals)
 
-## Repositories
+### Networking Fundamentals
+A collection of technical guides covering DNS, computer networks, IP addressing, binary conversion, subnetting, CIDR, and the OSI model.
 
-| Repository | Description |
-|------------|-------------|
-| [Cloud-Computing-Fundamentals](https://github.com/divine-uzor/Cloud-Computing-Fundamentals) | Documented notes covering Azure deployment models, compute, networking, storage, identity, access control, Zero Trust, and Defense in Depth |
-| [Networking-Fundamentals](https://github.com/divine-uzor/Networking-Fundamentals) | Illustrated guide to DNS including record types, the lookup process, hierarchy, caching, and security |
+[Explore the repository](https://github.com/divine-uzor/Networking-Fundamentals)
 
+## Technical Focus
 
+- **Systems Administration:** Windows Server, Active Directory, Group Policy, Hyper-V
+- **Microsoft Azure:** Virtual Machines, Virtual Networks, Storage, RBAC, Azure Monitor
+- **Networking:** TCP/IP, DNS, DHCP, IPv4, IPv6, subnetting
+- **Automation:** PowerShell, Active Directory administration, employee lifecycle automation
+- **IT Operations:** Technical support, troubleshooting, access management, and documentation
 
-## Technologies and Tools
+## Certification
 
-![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![Azure Active Directory](https://img.shields.io/badge/Microsoft%20Entra%20ID-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat&logo=markdown&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-
-
+- Microsoft Certified: Azure Fundamentals (AZ-900)
 
 ## Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divine-uzor)
+- [LinkedIn](https://www.linkedin.com/in/divine-uzor)
+- [GitHub Projects](https://github.com/divine-uzor?tab=repositories)
 
-
-
-*Learning in public. Building in the open. One commit at a time.*
+*Building reliable infrastructure. Documenting practical implementations.*
