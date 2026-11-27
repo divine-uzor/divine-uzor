@@ -1,6 +1,6 @@
 # Divine Uzor
 
-This profile brings together practical infrastructure projects and technical reference material. The repositories document implementations, configurations, automation, and supporting guides, with the Windows Server infrastructure project serving as a central portfolio piece.
+I help organizations deliver reliable IT services by combining technical troubleshooting with a customer-first approach. My work spans IT operations, infrastructure support, and systems administration, with practical experience building Windows Server environments, managing Active Directory, automating administrative tasks with PowerShell, supporting network services, and working with Microsoft Azure.
 
 ## Featured Projects
 
