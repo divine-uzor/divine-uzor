@@ -1,7 +1,3 @@
-# Divine Uzor
-
-**IT Infrastructure & Support Specialist | Systems Administration | Microsoft Cloud & Modern Workplace**
-
 I help organizations maintain reliable IT environments through technical troubleshooting, infrastructure support, systems administration, and Microsoft cloud technologies.
 
 My technical focus spans Windows Server administration, Active Directory, Microsoft 365, Microsoft Entra ID, endpoint management, and Azure infrastructure. I enjoy solving technical problems, managing identities and access, supporting IT environments, and documenting practical solutions that improve operational efficiency.
