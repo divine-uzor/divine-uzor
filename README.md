@@ -10,6 +10,12 @@ An end-to-end Windows Server infrastructure project covering virtualization, Act
 
 [Explore the 18 implementation labs](https://github.com/divine-uzor/Windows-Server)
 
+### Azure Cloud Infrastructure
+
+A growing collection of practical Azure administration labs covering virtual networks, Windows and Linux virtual machines, VNet peering, managed disk snapshots and recovery, VM resizing, Virtual Machine Scale Sets and autoscaling, Azure Bastion, and Point-to-Site VPN connectivity.
+
+[Explore the 7 Azure infrastructure labs](https://github.com/divine-uzor/Azure-Cloud-Infrastructure)
+
 ### Cloud Computing Fundamentals
 
 A technical reference covering cloud computing concepts and Microsoft Azure services, including compute, networking, storage, identity, access management, and security.
@@ -28,7 +34,7 @@ A collection of technical guides covering DNS, computer networks, IP addressing,
 - **Systems Administration:** Windows Server, Active Directory, Group Policy, Hyper-V, DNS, DHCP, file services, and PowerShell.
 - **Microsoft Cloud & Identity:** Microsoft 365, Microsoft Entra ID, Azure, identity and access management, and role-based access control (RBAC).
 - **Modern Workplace & Endpoint Management:** Microsoft Intune, SharePoint, endpoint management, and Microsoft 365 administration.
-- **Cloud Infrastructure:** Azure Virtual Machines, Virtual Networks, Storage Accounts, Resource Groups, and Azure Monitor.
+- **Cloud Infrastructure:** Azure Virtual Machines, Virtual Networks, Storage Accounts, Resource Groups, Azure Bastion, VPN Gateway, and Azure Monitor.
 - **Networking & Security:** TCP/IP, IPv4, IPv6, subnetting, network troubleshooting, access control, and security fundamentals.
 
 ## Certification
